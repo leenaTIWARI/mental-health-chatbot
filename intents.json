@@ -1,0 +1,29 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey"],
+      "responses": ["Hello, how are you feeling today?", "Hi there!"]
+    },
+    {
+      "tag": "sad",
+      "patterns": ["I am sad", "Feeling depressed", "Not okay"],
+      "responses": ["I'm sorry you're feeling this way.", "You are not alone."]
+    },
+    {
+      "tag": "stress",
+      "patterns": ["I am stressed", "Too much pressure"],
+      "responses": ["Take a deep breath.", "Try taking a short break."]
+    },
+    {
+      "tag": "happy",
+      "patterns": ["I am happy", "Feeling great"],
+      "responses": ["That's wonderful!", "Keep smiling."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you"],
+      "responses": ["Take care.", "Goodbye!"]
+    }
+  ]
+}
